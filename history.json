@@ -1454,8 +1454,8 @@
       "is_adult": false,
       "review_score": 6,
       "review_score_label": "大多好評",
-      "review_percent": 75,
-      "review_count": 20
+      "review_percent": 71,
+      "review_count": 21
     },
     "3992000": {
       "appid": "3992000",
@@ -7577,8 +7577,8 @@
       "is_adult": false,
       "review_score": 7,
       "review_score_label": "好評",
-      "review_percent": 88,
-      "review_count": 35
+      "review_percent": 89,
+      "review_count": 37
     },
     "5585980": {
       "appid": "5585980",
@@ -9678,7 +9678,7 @@
       "review_score": 8,
       "review_score_label": "極度好評",
       "review_percent": 92,
-      "review_count": 50
+      "review_count": 52
     },
     "5267090": {
       "appid": "5267090",
@@ -11551,8 +11551,8 @@
       "is_adult": false,
       "review_score": 7,
       "review_score_label": "好評",
-      "review_percent": 83,
-      "review_count": 12
+      "review_percent": 84,
+      "review_count": 13
     },
     "5577900": {
       "appid": "5577900",
@@ -13171,8 +13171,8 @@
       "is_adult": false,
       "review_score": 5,
       "review_score_label": "褒貶不一",
-      "review_percent": 69,
-      "review_count": 530
+      "review_percent": 68,
+      "review_count": 532
     },
     "3509380": {
       "appid": "3509380",
@@ -17097,7 +17097,7 @@
       "review_score": 6,
       "review_score_label": "大多好評",
       "review_percent": 79,
-      "review_count": 588
+      "review_count": 592
     },
     "5462680": {
       "appid": "5462680",
@@ -20431,7 +20431,7 @@
       "review_score": 9,
       "review_score_label": "壓倒性好評",
       "review_percent": 97,
-      "review_count": 8589
+      "review_count": 8853
     },
     "2015050": {
       "appid": "2015050",
@@ -22996,9 +22996,9 @@
       "discount_end": null,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "2 篇使用者評論",
-      "review_percent": 50,
-      "review_count": 2
+      "review_score_label": "3 篇使用者評論",
+      "review_percent": 33,
+      "review_count": 3
     },
     "2404980": {
       "appid": "2404980",
@@ -25535,7 +25535,7 @@
       "review_score": 7,
       "review_score_label": "好評",
       "review_percent": 100,
-      "review_count": 16
+      "review_count": 17
     },
     "4266710": {
       "appid": "4266710",
@@ -26823,8 +26823,8 @@
       "is_adult": false,
       "review_score": 5,
       "review_score_label": "褒貶不一",
-      "review_percent": 61,
-      "review_count": 31
+      "review_percent": 59,
+      "review_count": 32
     },
     "5438150": {
       "appid": "5438150",
@@ -29222,7 +29222,7 @@
       "review_score": 6,
       "review_score_label": "大多好評",
       "review_percent": 79,
-      "review_count": 200
+      "review_count": 201
     },
     "1209970": {
       "appid": "1209970",
@@ -31928,8 +31928,8 @@
       "is_adult": false,
       "review_score": 4,
       "review_score_label": "大多負評",
-      "review_percent": 37,
-      "review_count": 16
+      "review_percent": 35,
+      "review_count": 17
     },
     "5573830": {
       "appid": "5573830",
@@ -36922,10 +36922,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4882810/21bbe2d56d5cdffb3d9a575cb6c4bb28c8a2af60/header.jpg?t=1796414818",
       "discount_end": null,
       "is_adult": false,
-      "review_score": null,
-      "review_score_label": null,
-      "review_percent": null,
-      "review_count": null
+      "review_score": 0,
+      "review_score_label": "1 篇使用者評論",
+      "review_percent": 0,
+      "review_count": 1
     },
     "5044520": {
       "appid": "5044520",
@@ -40778,7 +40778,7 @@
       "review_score": 8,
       "review_score_label": "極度好評",
       "review_percent": 87,
-      "review_count": 2492
+      "review_count": 2502
     },
     "5429840": {
       "appid": "5429840",
@@ -42274,7 +42274,7 @@
       "review_score": 5,
       "review_score_label": "褒貶不一",
       "review_percent": 60,
-      "review_count": 309
+      "review_count": 310
     },
     "5288650": {
       "appid": "5288650",
@@ -44632,8 +44632,8 @@
       "is_adult": false,
       "review_score": 6,
       "review_score_label": "大多好評",
-      "review_percent": 77,
-      "review_count": 22
+      "review_percent": 78,
+      "review_count": 23
     },
     "5322990": {
       "appid": "5322990",
@@ -45320,7 +45320,7 @@
       "review_score": 6,
       "review_score_label": "大多好評",
       "review_percent": 78,
-      "review_count": 442
+      "review_count": 443
     },
     "3935200": {
       "appid": "3935200",
@@ -48661,8 +48661,8 @@
       "is_adult": false,
       "review_score": 8,
       "review_score_label": "極度好評",
-      "review_percent": 84,
-      "review_count": 284
+      "review_percent": 85,
+      "review_count": 307
     },
     "4164330": {
       "appid": "4164330",
@@ -48701,7 +48701,7 @@
       "review_score": 8,
       "review_score_label": "極度好評",
       "review_percent": 98,
-      "review_count": 274
+      "review_count": 278
     },
     "5576730": {
       "appid": "5576730",
@@ -52938,7 +52938,7 @@
       "review_score": 8,
       "review_score_label": "極度好評",
       "review_percent": 93,
-      "review_count": 634
+      "review_count": 637
     },
     "5138990": {
       "appid": "5138990",
@@ -55708,10 +55708,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4340180/5441c595cea315a199ba9814dc4fe0319ea49f20/header.jpg?t=1797618010",
       "discount_end": null,
       "is_adult": false,
-      "review_score": 4,
-      "review_score_label": "大多負評",
-      "review_percent": 20,
-      "review_count": 10
+      "review_score": 3,
+      "review_score_label": "負評",
+      "review_percent": 18,
+      "review_count": 11
     },
     "4574740": {
       "appid": "4574740",
@@ -56100,8 +56100,8 @@
       "is_adult": false,
       "review_score": 5,
       "review_score_label": "褒貶不一",
-      "review_percent": 51,
-      "review_count": 37
+      "review_percent": 52,
+      "review_count": 40
     },
     "5466130": {
       "appid": "5466130",
@@ -57077,8 +57077,8 @@
       "is_adult": false,
       "review_score": 6,
       "review_score_label": "大多好評",
-      "review_percent": 75,
-      "review_count": 12
+      "review_percent": 76,
+      "review_count": 13
     },
     "5313980": {
       "appid": "5313980",
@@ -58276,7 +58276,7 @@
       "review_score": 8,
       "review_score_label": "極度好評",
       "review_percent": 89,
-      "review_count": 496
+      "review_count": 500
     },
     "2659460": {
       "appid": "2659460",
@@ -60817,7 +60817,7 @@
       "review_score": 5,
       "review_score_label": "褒貶不一",
       "review_percent": 41,
-      "review_count": 73
+      "review_count": 75
     },
     "3422660": {
       "appid": "3422660",
@@ -61527,9 +61527,9 @@
       "discount_end": null,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "2 篇使用者評論",
+      "review_score_label": "3 篇使用者評論",
       "review_percent": 100,
-      "review_count": 2
+      "review_count": 3
     },
     "4149080": {
       "appid": "4149080",
@@ -62718,7 +62718,7 @@
       "review_score": 6,
       "review_score_label": "大多好評",
       "review_percent": 71,
-      "review_count": 662
+      "review_count": 666
     },
     "5208540": {
       "appid": "5208540",
@@ -63155,8 +63155,8 @@
       "is_adult": false,
       "review_score": 5,
       "review_score_label": "褒貶不一",
-      "review_percent": 68,
-      "review_count": 61
+      "review_percent": 67,
+      "review_count": 62
     },
     "5586130": {
       "appid": "5586130",
@@ -64265,8 +64265,8 @@
       "is_adult": false,
       "review_score": 8,
       "review_score_label": "極度好評",
-      "review_percent": 89,
-      "review_count": 287
+      "review_percent": 88,
+      "review_count": 307
     },
     "4530230": {
       "appid": "4530230",
@@ -65669,7 +65669,7 @@
       "review_score": 8,
       "review_score_label": "極度好評",
       "review_percent": 94,
-      "review_count": 479
+      "review_count": 486
     },
     "5591280": {
       "appid": "5591280",
@@ -67651,8 +67651,8 @@
       "is_adult": false,
       "review_score": 4,
       "review_score_label": "大多負評",
-      "review_percent": 38,
-      "review_count": 47
+      "review_percent": 39,
+      "review_count": 48
     },
     "5561840": {
       "appid": "5561840",
@@ -67734,7 +67734,7 @@
       "review_score": 8,
       "review_score_label": "極度好評",
       "review_percent": 85,
-      "review_count": 271
+      "review_count": 273
     },
     "4426010": {
       "appid": "4426010",
@@ -68808,8 +68808,8 @@
       "is_adult": false,
       "review_score": 7,
       "review_score_label": "好評",
-      "review_percent": 89,
-      "review_count": 38
+      "review_percent": 90,
+      "review_count": 40
     },
     "4122580": {
       "appid": "4122580",
@@ -69323,7 +69323,7 @@
       "review_score": 8,
       "review_score_label": "極度好評",
       "review_percent": 85,
-      "review_count": 551
+      "review_count": 562
     },
     "4107690": {
       "appid": "4107690",
@@ -69714,7 +69714,7 @@
       "review_score": 5,
       "review_score_label": "褒貶不一",
       "review_percent": 65,
-      "review_count": 1776
+      "review_count": 1788
     },
     "3099830": {
       "appid": "3099830",
@@ -71932,8 +71932,8 @@
       "is_adult": false,
       "review_score": 7,
       "review_score_label": "好評",
-      "review_percent": 89,
-      "review_count": 28
+      "review_percent": 86,
+      "review_count": 29
     },
     "3850920": {
       "appid": "3850920",
@@ -72576,10 +72576,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4427620/ad4f21a1294670ac6bb07c160583bcd0f4e2e55a/header.jpg?t=1796950822",
       "discount_end": null,
       "is_adult": false,
-      "review_score": null,
-      "review_score_label": null,
-      "review_percent": null,
-      "review_count": null
+      "review_score": 0,
+      "review_score_label": "1 篇使用者評論",
+      "review_percent": 100,
+      "review_count": 1
     },
     "5178440": {
       "appid": "5178440",
@@ -74921,7 +74921,7 @@
       "is_adult": true,
       "review_score": 6,
       "review_score_label": "大多好評",
-      "review_percent": 78,
+      "review_percent": 79,
       "review_count": 238
     },
     "2648940": {
@@ -75822,7 +75822,7 @@
       "review_score": 8,
       "review_score_label": "極度好評",
       "review_percent": 94,
-      "review_count": 994
+      "review_count": 1053
     },
     "5544640": {
       "appid": "5544640",
@@ -76387,10 +76387,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5164990/14e70477e30d677fc9b8975c9dc78c48b0adee71/header.jpg?t=1796952810",
       "discount_end": null,
       "is_adult": true,
-      "review_score": null,
-      "review_score_label": null,
-      "review_percent": null,
-      "review_count": null
+      "review_score": 0,
+      "review_score_label": "1 篇使用者評論",
+      "review_percent": 100,
+      "review_count": 1
     },
     "5193900": {
       "appid": "5193900",
@@ -77098,7 +77098,7 @@
       "review_score": 8,
       "review_score_label": "極度好評",
       "review_percent": 85,
-      "review_count": 420
+      "review_count": 426
     },
     "5480600": {
       "appid": "5480600",
@@ -77661,7 +77661,7 @@
       "review_score": 8,
       "review_score_label": "極度好評",
       "review_percent": 95,
-      "review_count": 237
+      "review_count": 239
     },
     "4653530": {
       "appid": "4653530",
@@ -77735,8 +77735,8 @@
       "is_adult": false,
       "review_score": 7,
       "review_score_label": "好評",
-      "review_percent": 93,
-      "review_count": 16
+      "review_percent": 94,
+      "review_count": 17
     },
     "4745300": {
       "appid": "4745300",
@@ -78213,8 +78213,8 @@
       "is_adult": false,
       "review_score": 8,
       "review_score_label": "極度好評",
-      "review_percent": 89,
-      "review_count": 64
+      "review_percent": 90,
+      "review_count": 70
     },
     "5004770": {
       "appid": "5004770",
@@ -78526,7 +78526,7 @@
       "review_score": 6,
       "review_score_label": "大多好評",
       "review_percent": 76,
-      "review_count": 341
+      "review_count": 343
     },
     "4411580": {
       "appid": "4411580",
@@ -81792,7 +81792,7 @@
       "review_score": 6,
       "review_score_label": "大多好評",
       "review_percent": 77,
-      "review_count": 386
+      "review_count": 387
     },
     "5283600": {
       "appid": "5283600",
@@ -81941,10 +81941,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5415420/3bf51c7e2b10ad581332b2f356b4f49b22d29228/header.jpg?t=1797769887",
       "discount_end": null,
       "is_adult": false,
-      "review_score": 6,
-      "review_score_label": "大多好評",
-      "review_percent": 79,
-      "review_count": 403
+      "review_score": 8,
+      "review_score_label": "極度好評",
+      "review_percent": 80,
+      "review_count": 405
     },
     "3964000": {
       "appid": "3964000",
@@ -82100,8 +82100,8 @@
       "is_adult": true,
       "review_score": 6,
       "review_score_label": "大多好評",
-      "review_percent": 72,
-      "review_count": 25
+      "review_percent": 73,
+      "review_count": 26
     },
     "3375710": {
       "appid": "3375710",
@@ -82264,8 +82264,8 @@
       "is_adult": false,
       "review_score": 8,
       "review_score_label": "極度好評",
-      "review_percent": 86,
-      "review_count": 93
+      "review_percent": 85,
+      "review_count": 96
     },
     "1959420": {
       "appid": "1959420",
@@ -85237,7 +85237,7 @@
       "review_score": 5,
       "review_score_label": "褒貶不一",
       "review_percent": 40,
-      "review_count": 962
+      "review_count": 1018
     },
     "4679710": {
       "appid": "4679710",
@@ -85979,10 +85979,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5538800/04ed707acc7113c591aed2ad96a2c1a0a52d3913/header.jpg?t=1797445051",
       "discount_end": null,
       "is_adult": false,
-      "review_score": null,
-      "review_score_label": null,
-      "review_percent": null,
-      "review_count": null
+      "review_score": 0,
+      "review_score_label": "1 篇使用者評論",
+      "review_percent": 0,
+      "review_count": 1
     },
     "5653040": {
       "appid": "5653040",
@@ -87415,13 +87415,13 @@
       "appid": "5642320",
       "name": "Toy Tow",
       "url": "https://store.steampowered.com/app/5642320/",
-      "release_date": "2026-12-14",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5642320/c777006a33fc9166cb388ba437e084633df4cd13/capsule_231x87.jpg?t=1796457474",
-      "status": "upcoming",
-      "price_pct": null,
-      "price_original": null,
-      "price_final": null,
-      "release_epoch": null,
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5642320/c777006a33fc9166cb388ba437e084633df4cd13/capsule_231x87.jpg?t=1798615235",
+      "status": "live",
+      "price_pct": "-33%",
+      "price_original": "NT$ 69.00",
+      "price_final": "NT$ 46.00",
+      "release_epoch": 1798615236,
       "tags": [
         "休閒",
         "街機",
@@ -87436,8 +87436,8 @@
         "競分",
         "單人"
       ],
-      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5642320/a6b7d34774ff3da867d457eb49e120387cd30b10/header.jpg?t=1796457474",
-      "discount_end": null,
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5642320/a6b7d34774ff3da867d457eb49e120387cd30b10/header.jpg?t=1798615235",
+      "discount_end": 1799776833,
       "is_adult": false,
       "review_score": null,
       "review_score_label": null,
@@ -87676,7 +87676,7 @@
       "review_score": 8,
       "review_score_label": "極度好評",
       "review_percent": 86,
-      "review_count": 136
+      "review_count": 143
     },
     "5499680": {
       "appid": "5499680",
@@ -87915,7 +87915,7 @@
       "review_score": 7,
       "review_score_label": "好評",
       "review_percent": 95,
-      "review_count": 46
+      "review_count": 47
     },
     "3888530": {
       "appid": "3888530",
@@ -89245,9 +89245,9 @@
       "discount_end": null,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "5 篇使用者評論",
+      "review_score_label": "6 篇使用者評論",
       "review_percent": 100,
-      "review_count": 5
+      "review_count": 6
     },
     "5150590": {
       "appid": "5150590",
@@ -92832,9 +92832,9 @@
       "discount_end": null,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "5 篇使用者評論",
+      "review_score_label": "6 篇使用者評論",
       "review_percent": 100,
-      "review_count": 5
+      "review_count": 6
     },
     "4893850": {
       "appid": "4893850",
@@ -93266,7 +93266,7 @@
       "review_score": 9,
       "review_score_label": "壓倒性好評",
       "review_percent": 95,
-      "review_count": 940
+      "review_count": 950
     },
     "3585490": {
       "appid": "3585490",
@@ -93306,8 +93306,8 @@
       "is_adult": false,
       "review_score": 8,
       "review_score_label": "極度好評",
-      "review_percent": 92,
-      "review_count": 5433
+      "review_percent": 91,
+      "review_count": 5487
     },
     "3561090": {
       "appid": "3561090",
@@ -93383,8 +93383,8 @@
       "is_adult": false,
       "review_score": 8,
       "review_score_label": "極度好評",
-      "review_percent": 82,
-      "review_count": 95
+      "review_percent": 80,
+      "review_count": 101
     },
     "5533400": {
       "appid": "5533400",
@@ -95918,8 +95918,8 @@
       "is_adult": false,
       "review_score": 7,
       "review_score_label": "好評",
-      "review_percent": 84,
-      "review_count": 32
+      "review_percent": 82,
+      "review_count": 34
     },
     "5650730": {
       "appid": "5650730",
@@ -96207,8 +96207,8 @@
       "is_adult": false,
       "review_score": 8,
       "review_score_label": "極度好評",
-      "review_percent": 91,
-      "review_count": 82
+      "review_percent": 90,
+      "review_count": 84
     },
     "5762110": {
       "appid": "5762110",
@@ -96892,7 +96892,7 @@
       "review_score": 7,
       "review_score_label": "好評",
       "review_percent": 100,
-      "review_count": 10
+      "review_count": 11
     },
     "4826100": {
       "appid": "4826100",
@@ -97052,7 +97052,7 @@
       "review_score": 8,
       "review_score_label": "極度好評",
       "review_percent": 95,
-      "review_count": 81
+      "review_count": 83
     },
     "5644030": {
       "appid": "5644030",
@@ -98366,8 +98366,8 @@
       "is_adult": false,
       "review_score": 6,
       "review_score_label": "大多好評",
-      "review_percent": 73,
-      "review_count": 26
+      "review_percent": 74,
+      "review_count": 27
     },
     "5580470": {
       "appid": "5580470",
@@ -100703,10 +100703,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4655290/98883fe5c5fae44beeb9dad2740b756b14c94202/header.jpg?t=1797508158",
       "discount_end": 1798740052,
       "is_adult": false,
-      "review_score": 6,
-      "review_score_label": "大多好評",
-      "review_percent": 78,
-      "review_count": 19
+      "review_score": 7,
+      "review_score_label": "好評",
+      "review_percent": 80,
+      "review_count": 20
     },
     "4696510": {
       "appid": "4696510",
@@ -100889,7 +100889,7 @@
       "review_score": 8,
       "review_score_label": "極度好評",
       "review_percent": 81,
-      "review_count": 58
+      "review_count": 60
     },
     "5199350": {
       "appid": "5199350",
@@ -101105,8 +101105,8 @@
       "is_adult": false,
       "review_score": 5,
       "review_score_label": "褒貶不一",
-      "review_percent": 57,
-      "review_count": 191
+      "review_percent": 56,
+      "review_count": 193
     },
     "5625810": {
       "appid": "5625810",
@@ -101185,8 +101185,8 @@
       "is_adult": false,
       "review_score": 6,
       "review_score_label": "大多好評",
-      "review_percent": 71,
-      "review_count": 69
+      "review_percent": 70,
+      "review_count": 70
     },
     "5655000": {
       "appid": "5655000",
@@ -102587,8 +102587,8 @@
       "is_adult": false,
       "review_score": 6,
       "review_score_label": "大多好評",
-      "review_percent": 70,
-      "review_count": 169
+      "review_percent": 71,
+      "review_count": 180
     },
     "4014180": {
       "appid": "4014180",
@@ -102741,10 +102741,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4454280/0d5d06694fc5c7b9929e66c811dbd661dc67ec14/header.jpg?t=1798045725",
       "discount_end": null,
       "is_adult": false,
-      "review_score": 6,
-      "review_score_label": "大多好評",
-      "review_percent": 78,
-      "review_count": 19
+      "review_score": 7,
+      "review_score_label": "好評",
+      "review_percent": 80,
+      "review_count": 20
     },
     "4458000": {
       "appid": "4458000",
@@ -103100,7 +103100,7 @@
       "review_score": 6,
       "review_score_label": "大多好評",
       "review_percent": 79,
-      "review_count": 167
+      "review_count": 176
     },
     "5609010": {
       "appid": "5609010",
@@ -103140,8 +103140,8 @@
       "is_adult": true,
       "review_score": 6,
       "review_score_label": "大多好評",
-      "review_percent": 78,
-      "review_count": 138
+      "review_percent": 79,
+      "review_count": 139
     },
     "5477280": {
       "appid": "5477280",
@@ -104639,8 +104639,8 @@
       "is_adult": false,
       "review_score": 7,
       "review_score_label": "好評",
-      "review_percent": 90,
-      "review_count": 10
+      "review_percent": 91,
+      "review_count": 12
     },
     "5657550": {
       "appid": "5657550",
@@ -108202,10 +108202,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5277580/eba68f90eb25f87d3c82a1e63529773e409ff0c9/header.jpg?t=1797530285",
       "discount_end": 1799085600,
       "is_adult": false,
-      "review_score": 6,
-      "review_score_label": "大多好評",
-      "review_percent": 70,
-      "review_count": 20
+      "review_score": 5,
+      "review_score_label": "褒貶不一",
+      "review_percent": 66,
+      "review_count": 21
     },
     "5293250": {
       "appid": "5293250",
@@ -108565,8 +108565,8 @@
       "is_adult": false,
       "review_score": 7,
       "review_score_label": "好評",
-      "review_percent": 94,
-      "review_count": 19
+      "review_percent": 95,
+      "review_count": 20
     },
     "3801400": {
       "appid": "3801400",
@@ -109546,8 +109546,8 @@
       "is_adult": false,
       "review_score": 5,
       "review_score_label": "褒貶不一",
-      "review_percent": 69,
-      "review_count": 91
+      "review_percent": 68,
+      "review_count": 92
     },
     "4309460": {
       "appid": "4309460",
@@ -109858,8 +109858,8 @@
       "is_adult": false,
       "review_score": 8,
       "review_score_label": "極度好評",
-      "review_percent": 90,
-      "review_count": 597
+      "review_percent": 89,
+      "review_count": 672
     },
     "5642660": {
       "appid": "5642660",
@@ -113170,8 +113170,8 @@
       "is_adult": false,
       "review_score": 7,
       "review_score_label": "好評",
-      "review_percent": 92,
-      "review_count": 13
+      "review_percent": 93,
+      "review_count": 15
     },
     "4145710": {
       "appid": "4145710",
@@ -114283,8 +114283,8 @@
       "is_adult": false,
       "review_score": 5,
       "review_score_label": "褒貶不一",
-      "review_percent": 67,
-      "review_count": 53
+      "review_percent": 69,
+      "review_count": 55
     },
     "5317860": {
       "appid": "5317860",
@@ -114986,7 +114986,7 @@
       "review_score": 8,
       "review_score_label": "極度好評",
       "review_percent": 89,
-      "review_count": 298
+      "review_count": 328
     },
     "5454350": {
       "appid": "5454350",
@@ -115137,9 +115137,9 @@
       "discount_end": null,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "4 篇使用者評論",
+      "review_score_label": "6 篇使用者評論",
       "review_percent": 50,
-      "review_count": 4
+      "review_count": 6
     },
     "5392270": {
       "appid": "5392270",
@@ -115180,7 +115180,7 @@
       "review_score": 7,
       "review_score_label": "好評",
       "review_percent": 97,
-      "review_count": 36
+      "review_count": 38
     },
     "5226920": {
       "appid": "5226920",
@@ -115262,7 +115262,7 @@
       "review_score": 6,
       "review_score_label": "大多好評",
       "review_percent": 73,
-      "review_count": 676
+      "review_count": 684
     },
     "2934750": {
       "appid": "2934750",
@@ -116115,8 +116115,8 @@
       "is_adult": false,
       "review_score": 7,
       "review_score_label": "好評",
-      "review_percent": 90,
-      "review_count": 40
+      "review_percent": 88,
+      "review_count": 43
     },
     "5657820": {
       "appid": "5657820",
@@ -119578,9 +119578,9 @@
       "discount_end": null,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "6 篇使用者評論",
+      "review_score_label": "7 篇使用者評論",
       "review_percent": 100,
-      "review_count": 6
+      "review_count": 7
     },
     "3991760": {
       "appid": "3991760",
@@ -120718,7 +120718,7 @@
       "review_score": 6,
       "review_score_label": "大多好評",
       "review_percent": 74,
-      "review_count": 104
+      "review_count": 109
     },
     "4838120": {
       "appid": "4838120",
@@ -121052,9 +121052,9 @@
       "discount_end": 1799517624,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "6 篇使用者評論",
-      "review_percent": 100,
-      "review_count": 6
+      "review_score_label": "8 篇使用者評論",
+      "review_percent": 87,
+      "review_count": 8
     },
     "5381690": {
       "appid": "5381690",
@@ -121199,8 +121199,8 @@
       "is_adult": false,
       "review_score": 7,
       "review_score_label": "好評",
-      "review_percent": 93,
-      "review_count": 15
+      "review_percent": 87,
+      "review_count": 16
     },
     "4708690": {
       "appid": "4708690",
@@ -123220,9 +123220,9 @@
       "discount_end": 1799172006,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "4 篇使用者評論",
-      "review_percent": 75,
-      "review_count": 4
+      "review_score_label": "5 篇使用者評論",
+      "review_percent": 80,
+      "review_count": 5
     },
     "5657400": {
       "appid": "5657400",
@@ -123303,8 +123303,8 @@
       "is_adult": false,
       "review_score": 8,
       "review_score_label": "極度好評",
-      "review_percent": 85,
-      "review_count": 406
+      "review_percent": 84,
+      "review_count": 408
     },
     "5663610": {
       "appid": "5663610",
@@ -123935,7 +123935,7 @@
       "review_score": 8,
       "review_score_label": "極度好評",
       "review_percent": 92,
-      "review_count": 171
+      "review_count": 183
     },
     "5609790": {
       "appid": "5609790",
@@ -124250,7 +124250,7 @@
       "review_score": 7,
       "review_score_label": "好評",
       "review_percent": 85,
-      "review_count": 27
+      "review_count": 28
     },
     "4883760": {
       "appid": "4883760",
@@ -124329,10 +124329,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5391600/5e0490f9da5703da679448f7b3cb11ab82ef5657/header.jpg?t=1797983325",
       "discount_end": null,
       "is_adult": false,
-      "review_score": 0,
-      "review_score_label": "8 篇使用者評論",
-      "review_percent": 12,
-      "review_count": 8
+      "review_score": 4,
+      "review_score_label": "大多負評",
+      "review_percent": 20,
+      "review_count": 10
     },
     "5412480": {
       "appid": "5412480",
@@ -124679,8 +124679,8 @@
       "is_adult": false,
       "review_score": 8,
       "review_score_label": "極度好評",
-      "review_percent": 83,
-      "review_count": 79
+      "review_percent": 84,
+      "review_count": 82
     },
     "912000": {
       "appid": "912000",
@@ -124898,8 +124898,8 @@
       "is_adult": false,
       "review_score": 8,
       "review_score_label": "極度好評",
-      "review_percent": 80,
-      "review_count": 68
+      "review_percent": 81,
+      "review_count": 69
     },
     "5539860": {
       "appid": "5539860",
@@ -125244,8 +125244,8 @@
       "is_adult": false,
       "review_score": 8,
       "review_score_label": "極度好評",
-      "review_percent": 86,
-      "review_count": 310
+      "review_percent": 85,
+      "review_count": 314
     },
     "4021090": {
       "appid": "4021090",
@@ -125363,8 +125363,8 @@
       "is_adult": false,
       "review_score": 8,
       "review_score_label": "極度好評",
-      "review_percent": 81,
-      "review_count": 64
+      "review_percent": 82,
+      "review_count": 67
     },
     "3629570": {
       "appid": "3629570",
@@ -129354,10 +129354,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5780980/49f31fad226ce5123425d0ea6313a56cec94a841/header.jpg?t=1798040198",
       "discount_end": null,
       "is_adult": false,
-      "review_score": null,
-      "review_score_label": null,
-      "review_percent": null,
-      "review_count": null
+      "review_score": 0,
+      "review_score_label": "2 篇使用者評論",
+      "review_percent": 100,
+      "review_count": 2
     },
     "5583510": {
       "appid": "5583510",
@@ -129508,8 +129508,8 @@
       "is_adult": false,
       "review_score": 8,
       "review_score_label": "極度好評",
-      "review_percent": 88,
-      "review_count": 86
+      "review_percent": 89,
+      "review_count": 93
     },
     "5617580": {
       "appid": "5617580",
@@ -129840,7 +129840,7 @@
       "review_score": 5,
       "review_score_label": "褒貶不一",
       "review_percent": 51,
-      "review_count": 245
+      "review_count": 268
     },
     "4799260": {
       "appid": "4799260",
@@ -130033,7 +130033,7 @@
       "is_adult": false,
       "review_score": 8,
       "review_score_label": "極度好評",
-      "review_percent": 92,
+      "review_percent": 90,
       "review_count": 51
     },
     "5403550": {
@@ -130899,8 +130899,8 @@
       "is_adult": false,
       "review_score": 5,
       "review_score_label": "褒貶不一",
-      "review_percent": 50,
-      "review_count": 34
+      "review_percent": 48,
+      "review_count": 35
     },
     "5694980": {
       "appid": "5694980",
@@ -131499,10 +131499,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5438440/3718bbc14f290cd1df911c6ee3e0fe0630b446ae/header.jpg?t=1798012861",
       "discount_end": 1799258459,
       "is_adult": false,
-      "review_score": null,
-      "review_score_label": null,
-      "review_percent": null,
-      "review_count": null
+      "review_score": 0,
+      "review_score_label": "3 篇使用者評論",
+      "review_percent": 100,
+      "review_count": 3
     },
     "5669530": {
       "appid": "5669530",
@@ -132801,8 +132801,8 @@
       "is_adult": false,
       "review_score": 7,
       "review_score_label": "好評",
-      "review_percent": 80,
-      "review_count": 21
+      "review_percent": 84,
+      "review_count": 26
     },
     "4223190": {
       "appid": "4223190",
@@ -132861,8 +132861,8 @@
       "is_adult": false,
       "review_score": 7,
       "review_score_label": "好評",
-      "review_percent": 89,
-      "review_count": 19
+      "review_percent": 85,
+      "review_count": 20
     },
     "4942420": {
       "appid": "4942420",
@@ -132995,8 +132995,8 @@
       "is_adult": false,
       "review_score": 5,
       "review_score_label": "褒貶不一",
-      "review_percent": 65,
-      "review_count": 46
+      "review_percent": 67,
+      "review_count": 49
     },
     "5026310": {
       "appid": "5026310",
@@ -133362,8 +133362,8 @@
       "is_adult": false,
       "review_score": 6,
       "review_score_label": "大多好評",
-      "review_percent": 72,
-      "review_count": 233
+      "review_percent": 73,
+      "review_count": 243
     },
     "3907570": {
       "appid": "3907570",
@@ -133518,8 +133518,8 @@
       "is_adult": false,
       "review_score": 6,
       "review_score_label": "大多好評",
-      "review_percent": 71,
-      "review_count": 21
+      "review_percent": 73,
+      "review_count": 23
     },
     "5436960": {
       "appid": "5436960",
@@ -133557,10 +133557,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5436960/e9aa17861030e6da033b3828aa20948146a7db27/header.jpg?t=1798569068",
       "discount_end": 1799776806,
       "is_adult": false,
-      "review_score": null,
-      "review_score_label": null,
-      "review_percent": null,
-      "review_count": null
+      "review_score": 0,
+      "review_score_label": "1 篇使用者評論",
+      "review_percent": 100,
+      "review_count": 1
     },
     "5444680": {
       "appid": "5444680",
@@ -134024,8 +134024,8 @@
       "is_adult": false,
       "review_score": 8,
       "review_score_label": "極度好評",
-      "review_percent": 84,
-      "review_count": 89
+      "review_percent": 86,
+      "review_count": 90
     },
     "5669360": {
       "appid": "5669360",
@@ -134147,8 +134147,8 @@
       "is_adult": false,
       "review_score": 6,
       "review_score_label": "大多好評",
-      "review_percent": 71,
-      "review_count": 160
+      "review_percent": 73,
+      "review_count": 167
     },
     "5673340": {
       "appid": "5673340",
@@ -134708,9 +134708,9 @@
       "discount_end": 1798653602,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "8 篇使用者評論",
+      "review_score_label": "9 篇使用者評論",
       "review_percent": 100,
-      "review_count": 8
+      "review_count": 9
     },
     "4998980": {
       "appid": "4998980",
@@ -138621,9 +138621,9 @@
       "discount_end": 1799344822,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "2 篇使用者評論",
+      "review_score_label": "3 篇使用者評論",
       "review_percent": 100,
-      "review_count": 2
+      "review_count": 3
     },
     "4706370": {
       "appid": "4706370",
@@ -139633,9 +139633,9 @@
       "discount_end": 1798826436,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "2 篇使用者評論",
+      "review_score_label": "3 篇使用者評論",
       "review_percent": 100,
-      "review_count": 2
+      "review_count": 3
     },
     "5489260": {
       "appid": "5489260",
@@ -139770,8 +139770,8 @@
       "is_adult": false,
       "review_score": 4,
       "review_score_label": "大多負評",
-      "review_percent": 37,
-      "review_count": 32
+      "review_percent": 39,
+      "review_count": 33
     },
     "5534010": {
       "appid": "5534010",
@@ -140594,10 +140594,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5763220/a9014f891084e4678369c7b4fa75bc44d36725e7/header.jpg?t=1798177211",
       "discount_end": 1799344810,
       "is_adult": false,
-      "review_score": null,
-      "review_score_label": null,
-      "review_percent": null,
-      "review_count": null
+      "review_score": 0,
+      "review_score_label": "1 篇使用者評論",
+      "review_percent": 0,
+      "review_count": 1
     },
     "5764730": {
       "appid": "5764730",
@@ -141472,8 +141472,8 @@
       "is_adult": false,
       "review_score": 6,
       "review_score_label": "大多好評",
-      "review_percent": 78,
-      "review_count": 80
+      "review_percent": 77,
+      "review_count": 81
     },
     "5442270": {
       "appid": "5442270",
@@ -142693,7 +142693,7 @@
       "review_score": 7,
       "review_score_label": "好評",
       "review_percent": 97,
-      "review_count": 34
+      "review_count": 40
     },
     "5677480": {
       "appid": "5677480",
@@ -143658,10 +143658,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5288740/41bd19d940853c81df29f027f03c0c9011e8ac35/header_tchinese.jpg?t=1798221888",
       "discount_end": 1799431214,
       "is_adult": false,
-      "review_score": 4,
-      "review_score_label": "大多負評",
-      "review_percent": 35,
-      "review_count": 14
+      "review_score": 5,
+      "review_score_label": "褒貶不一",
+      "review_percent": 40,
+      "review_count": 15
     },
     "5320030": {
       "appid": "5320030",
@@ -145241,9 +145241,9 @@
       "discount_end": 1799431234,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "8 篇使用者評論",
-      "review_percent": 87,
-      "review_count": 8
+      "review_score_label": "9 篇使用者評論",
+      "review_percent": 88,
+      "review_count": 9
     },
     "5070490": {
       "appid": "5070490",
@@ -145718,9 +145718,9 @@
       "discount_end": 1799517624,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "1 篇使用者評論",
-      "review_percent": 0,
-      "review_count": 1
+      "review_score_label": "2 篇使用者評論",
+      "review_percent": 50,
+      "review_count": 2
     },
     "5772870": {
       "appid": "5772870",
@@ -147031,10 +147031,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5795260/dca8fc8ede0b3112e8ccae7cd236ec6eada2465c/header_tchinese.jpg?t=1798358520",
       "discount_end": 1799604058,
       "is_adult": false,
-      "review_score": 7,
-      "review_score_label": "好評",
-      "review_percent": 80,
-      "review_count": 25
+      "review_score": 6,
+      "review_score_label": "大多好評",
+      "review_percent": 77,
+      "review_count": 27
     },
     "5811120": {
       "appid": "5811120",
@@ -147704,8 +147704,8 @@
       "is_adult": false,
       "review_score": 5,
       "review_score_label": "褒貶不一",
-      "review_percent": 40,
-      "review_count": 15
+      "review_percent": 47,
+      "review_count": 17
     },
     "5056930": {
       "appid": "5056930",
@@ -148050,8 +148050,8 @@
       "is_adult": false,
       "review_score": 6,
       "review_score_label": "大多好評",
-      "review_percent": 73,
-      "review_count": 72
+      "review_percent": 74,
+      "review_count": 71
     },
     "5335700": {
       "appid": "5335700",
@@ -148459,9 +148459,9 @@
       "discount_end": 1799258410,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "2 篇使用者評論",
+      "review_score_label": "4 篇使用者評論",
       "review_percent": 100,
-      "review_count": 2
+      "review_count": 4
     },
     "2506200": {
       "appid": "2506200",
@@ -149215,7 +149215,7 @@
       "review_score": 7,
       "review_score_label": "好評",
       "review_percent": 100,
-      "review_count": 14
+      "review_count": 22
     },
     "5611750": {
       "appid": "5611750",
@@ -151051,8 +151051,8 @@
       "is_adult": false,
       "review_score": 6,
       "review_score_label": "大多好評",
-      "review_percent": 75,
-      "review_count": 41
+      "review_percent": 74,
+      "review_count": 43
     },
     "5782950": {
       "appid": "5782950",
@@ -151237,10 +151237,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5672210/473438e32a5667f62e401c044bc6b2252ce33241/header.jpg?t=1798442401",
       "discount_end": 1799604052,
       "is_adult": false,
-      "review_score": 0,
-      "review_score_label": "7 篇使用者評論",
-      "review_percent": 71,
-      "review_count": 7
+      "review_score": 5,
+      "review_score_label": "褒貶不一",
+      "review_percent": 69,
+      "review_count": 13
     },
     "5684770": {
       "appid": "5684770",
@@ -151873,10 +151873,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4567180/5209bd481fcbd6f7d17ff2972f73007cdc5d54d8/header.jpg?t=1798538642",
       "discount_end": 1799172056,
       "is_adult": false,
-      "review_score": null,
-      "review_score_label": null,
-      "review_percent": null,
-      "review_count": null
+      "review_score": 0,
+      "review_score_label": "1 篇使用者評論",
+      "review_percent": 100,
+      "review_count": 1
     },
     "5110300": {
       "appid": "5110300",
@@ -152422,10 +152422,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5374380/d5f94a34ab1ed6f6054a4c799a71c396a0572f58/header.jpg?t=1798483800",
       "discount_end": 1799690458,
       "is_adult": false,
-      "review_score": 6,
-      "review_score_label": "大多好評",
-      "review_percent": 71,
-      "review_count": 14
+      "review_score": 5,
+      "review_score_label": "褒貶不一",
+      "review_percent": 66,
+      "review_count": 15
     },
     "5733780": {
       "appid": "5733780",
@@ -152585,10 +152585,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1481890/6a2ff01904afd2acc465e116675ed2137c39f061/header.jpg?t=1798477482",
       "discount_end": 1799258429,
       "is_adult": false,
-      "review_score": null,
-      "review_score_label": null,
-      "review_percent": null,
-      "review_count": null
+      "review_score": 0,
+      "review_score_label": "1 篇使用者評論",
+      "review_percent": 0,
+      "review_count": 1
     },
     "5586780": {
       "appid": "5586780",
@@ -152955,10 +152955,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5808580/d2f0a62a803690efb2e091a94ea3ea6d5464d957/header.jpg?t=1798391187",
       "discount_end": null,
       "is_adult": false,
-      "review_score": 0,
-      "review_score_label": "7 篇使用者評論",
+      "review_score": 7,
+      "review_score_label": "好評",
       "review_percent": 100,
-      "review_count": 7
+      "review_count": 10
     },
     "5852820": {
       "appid": "5852820",
@@ -153184,8 +153184,8 @@
       "is_adult": false,
       "review_score": 7,
       "review_score_label": "好評",
-      "review_percent": 93,
-      "review_count": 32
+      "review_percent": 95,
+      "review_count": 40
     },
     "4568480": {
       "appid": "4568480",
@@ -153385,12 +153385,12 @@
       "name": "童話 Online",
       "url": "https://store.steampowered.com/app/4766400/",
       "release_date": "2026-12-30",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4766400/43a43dbeea274bb6d4f4ecddff27e2228ce75eef/capsule_231x87.jpg?t=1797579827",
-      "status": "upcoming",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4766400/43a43dbeea274bb6d4f4ecddff27e2228ce75eef/capsule_231x87.jpg?t=1798613639",
+      "status": "live",
       "price_pct": null,
       "price_original": null,
       "price_final": "免費",
-      "release_epoch": null,
+      "release_epoch": 1798610535,
       "tags": [
         "角色扮演",
         "可愛",
@@ -153413,7 +153413,7 @@
         "劇情豐富",
         "玩家合作"
       ],
-      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4766400/6700df1e647650a58a788b58cb5ee7f82088dede/header.jpg?t=1797579827",
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4766400/6700df1e647650a58a788b58cb5ee7f82088dede/header.jpg?t=1798613639",
       "discount_end": null,
       "is_adult": false,
       "review_score": null,
@@ -153498,10 +153498,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5450050/43d7d3214f51ad28516592c249343df8d9f44b91/header.jpg?t=1798545632",
       "discount_end": 1799776831,
       "is_adult": false,
-      "review_score": null,
-      "review_score_label": null,
-      "review_percent": null,
-      "review_count": null
+      "review_score": 0,
+      "review_score_label": "1 篇使用者評論",
+      "review_percent": 100,
+      "review_count": 1
     },
     "5512430": {
       "appid": "5512430",
@@ -153572,10 +153572,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4482970/1727bc5c65c517828d90262d580c205d1f47ef64/header.jpg?t=1798553479",
       "discount_end": 1799776817,
       "is_adult": false,
-      "review_score": null,
-      "review_score_label": null,
-      "review_percent": null,
-      "review_count": null
+      "review_score": 0,
+      "review_score_label": "1 篇使用者評論",
+      "review_percent": 100,
+      "review_count": 1
     },
     "5782260": {
       "appid": "5782260",
@@ -153801,9 +153801,9 @@
       "discount_end": 1799085605,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "3 篇使用者評論",
+      "review_score_label": "7 篇使用者評論",
       "review_percent": 100,
-      "review_count": 3
+      "review_count": 7
     },
     "4179320": {
       "appid": "4179320",
@@ -154149,7 +154149,7 @@
       "review_score": 7,
       "review_score_label": "好評",
       "review_percent": 88,
-      "review_count": 17
+      "review_count": 18
     },
     "4303740": {
       "appid": "4303740",
@@ -154230,8 +154230,8 @@
       "is_adult": false,
       "review_score": 4,
       "review_score_label": "大多負評",
-      "review_percent": 33,
-      "review_count": 24
+      "review_percent": 34,
+      "review_count": 26
     },
     "5107200": {
       "appid": "5107200",
@@ -155133,9 +155133,9 @@
       "discount_end": 1799085654,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "5 篇使用者評論",
+      "review_score_label": "6 篇使用者評論",
       "review_percent": 100,
-      "review_count": 5
+      "review_count": 6
     },
     "5801990": {
       "appid": "5801990",
@@ -156085,10 +156085,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5771360/c8843c863d8354f1ceb03ddf4e00c48fc3097865/header.jpg?t=1798516350",
       "discount_end": 1799085629,
       "is_adult": false,
-      "review_score": null,
-      "review_score_label": null,
-      "review_percent": null,
-      "review_count": null
+      "review_score": 0,
+      "review_score_label": "1 篇使用者評論",
+      "review_percent": 100,
+      "review_count": 1
     },
     "5795360": {
       "appid": "5795360",
@@ -156391,9 +156391,9 @@
       "discount_end": 1799690459,
       "is_adult": true,
       "review_score": 0,
-      "review_score_label": "1 篇使用者評論",
+      "review_score_label": "2 篇使用者評論",
       "review_percent": 100,
-      "review_count": 1
+      "review_count": 2
     },
     "5550210": {
       "appid": "5550210",
@@ -156987,12 +156987,12 @@
       "name": "Aidacra",
       "url": "https://store.steampowered.com/app/5817250/",
       "release_date": "2026-12-30",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5817250/a4220acb65ae23cfdf2c780939fa6cb37e0d1217/capsule_231x87.jpg?t=1797364143",
-      "status": "upcoming",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5817250/a4220acb65ae23cfdf2c780939fa6cb37e0d1217/capsule_231x87.jpg?t=1798602530",
+      "status": "live",
       "price_pct": null,
       "price_original": null,
       "price_final": "免費",
-      "release_epoch": 1798602480,
+      "release_epoch": 1798602529,
       "tags": [
         "卡牌對戰",
         "回合制戰術",
@@ -157015,7 +157015,7 @@
         "動物",
         "單人"
       ],
-      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5817250/e2cf4be4a6c96827bfdc935b11392435ef631287/header.jpg?t=1797364143",
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5817250/e2cf4be4a6c96827bfdc935b11392435ef631287/header.jpg?t=1798602530",
       "discount_end": null,
       "is_adult": false,
       "review_score": null,
@@ -157601,7 +157601,7 @@
       "price_pct": null,
       "price_original": null,
       "price_final": null,
-      "release_epoch": 1798598640,
+      "release_epoch": null,
       "tags": [
         "動作",
         "休閒",
@@ -157803,7 +157803,7 @@
       "price_pct": null,
       "price_original": null,
       "price_final": null,
-      "release_epoch": 1798603200,
+      "release_epoch": null,
       "tags": [
         "教育學習",
         "闔家",
@@ -158029,7 +158029,7 @@
       "price_pct": null,
       "price_original": null,
       "price_final": null,
-      "release_epoch": 1798599600,
+      "release_epoch": null,
       "tags": [
         "管理",
         "模擬",
@@ -158372,12 +158372,12 @@
       "name": "AfterRealm: Memories",
       "url": "https://store.steampowered.com/app/5373440/",
       "release_date": "2026-12-30",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5373440/64c12da6dc74ab1fd18ae39763f0c4356cea700f/capsule_231x87.jpg?t=1798478789",
-      "status": "upcoming",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5373440/64c12da6dc74ab1fd18ae39763f0c4356cea700f/capsule_231x87.jpg?t=1798609191",
+      "status": "live",
       "price_pct": null,
       "price_original": null,
-      "price_final": null,
-      "release_epoch": 1798639200,
+      "price_final": "NT$ 198.00",
+      "release_epoch": 1798609192,
       "tags": [
         "刷寶射擊",
         "角色扮演",
@@ -158394,7 +158394,7 @@
         "合作",
         "多人"
       ],
-      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5373440/60f85b606707f79623374d57ccbcb48badaa4df6/header.jpg?t=1798478789",
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5373440/60f85b606707f79623374d57ccbcb48badaa4df6/header.jpg?t=1798609191",
       "discount_end": null,
       "is_adult": false,
       "review_score": null,
@@ -158440,7 +158440,7 @@
       "name": "Uagi-Saba 2",
       "url": "https://store.steampowered.com/app/3429250/",
       "release_date": "2026-12-31",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3429250/856eced59b7bae7956e3b2ea4fe6c070ac7ccbdb/capsule_231x87.jpg?t=1798528723",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3429250/11da8ebd277bb61d61b98858de067b55ae6dc1e5/capsule_231x87.jpg?t=1798615155",
       "status": "upcoming",
       "price_pct": null,
       "price_original": null,
@@ -158462,7 +158462,7 @@
         "90 年代",
         "奇幻"
       ],
-      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3429250/4f6664a96dbd78c601d08e4fb8e623f755708042/header.jpg?t=1798528723",
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3429250/4f6664a96dbd78c601d08e4fb8e623f755708042/header.jpg?t=1798615155",
       "discount_end": null,
       "is_adult": false,
       "review_score": null,
@@ -158475,7 +158475,7 @@
       "name": "Warrior Is Just Going",
       "url": "https://store.steampowered.com/app/3932900/",
       "release_date": "2026-12-30",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932900/5630205bda268c699cfc8f9ecc2436d793f3ca49/capsule_231x87.jpg?t=1798050695",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932900/5630205bda268c699cfc8f9ecc2436d793f3ca49/capsule_231x87.jpg?t=1798614500",
       "status": "upcoming",
       "price_pct": null,
       "price_original": null,
@@ -158500,7 +158500,7 @@
         "劇情豐富",
         "像素風格"
       ],
-      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932900/2cffe8bde01c36cad1f7049e1950c867aad1fa0f/header.jpg?t=1798050695",
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932900/2cffe8bde01c36cad1f7049e1950c867aad1fa0f/header.jpg?t=1798614500",
       "discount_end": null,
       "is_adult": false,
       "review_score": null,
@@ -158618,21 +158618,21 @@
       "discount_end": null,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "3 篇使用者評論",
+      "review_score_label": "9 篇使用者評論",
       "review_percent": 100,
-      "review_count": 3
+      "review_count": 9
     },
     "4593890": {
       "appid": "4593890",
       "name": "桌面星球",
       "url": "https://store.steampowered.com/app/4593890/",
       "release_date": "2026-12-30",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4593890/f7b730dc2f7ebb79c4a468cc63e4200d3e13478a/capsule_231x87_tchinese.jpg?t=1798023640",
-      "status": "upcoming",
-      "price_pct": null,
-      "price_original": null,
-      "price_final": null,
-      "release_epoch": 1798602240,
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4593890/f7b730dc2f7ebb79c4a468cc63e4200d3e13478a/capsule_231x87_tchinese.jpg?t=1798600074",
+      "status": "live",
+      "price_pct": "-21%",
+      "price_original": "NT$ 117.00",
+      "price_final": "NT$ 93.00",
+      "release_epoch": 1798600076,
       "tags": [
         "自動化",
         "模擬",
@@ -158654,8 +158654,8 @@
         "即時",
         "太空模擬"
       ],
-      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4593890/978a800aff2250cf285c39b861e82c4ebc4a1f6a/header_tchinese.jpg?t=1798023640",
-      "discount_end": null,
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4593890/978a800aff2250cf285c39b861e82c4ebc4a1f6a/header_tchinese.jpg?t=1798600074",
+      "discount_end": 1799776853,
       "is_adult": false,
       "review_score": null,
       "review_score_label": null,
@@ -158701,7 +158701,7 @@
       "review_score": 5,
       "review_score_label": "褒貶不一",
       "review_percent": 50,
-      "review_count": 10
+      "review_count": 14
     },
     "4981020": {
       "appid": "4981020",
@@ -158893,9 +158893,9 @@
       "discount_end": 1799776826,
       "is_adult": false,
       "review_score": 0,
-      "review_score_label": "1 篇使用者評論",
+      "review_score_label": "2 篇使用者評論",
       "review_percent": 100,
-      "review_count": 1
+      "review_count": 2
     },
     "5617640": {
       "appid": "5617640",
@@ -158975,12 +158975,12 @@
       "name": "DFC : Desktop Football Club",
       "url": "https://store.steampowered.com/app/5527700/",
       "release_date": "2026-12-30",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5527700/de1893863904e89ae9522d881b6e768bf0335d01/capsule_231x87.jpg?t=1798319678",
-      "status": "upcoming",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5527700/de1893863904e89ae9522d881b6e768bf0335d01/capsule_231x87.jpg?t=1798606848",
+      "status": "live",
       "price_pct": null,
       "price_original": null,
       "price_final": "免費",
-      "release_epoch": 1798622580,
+      "release_epoch": 1798606847,
       "tags": [
         "運動",
         "足球",
@@ -159003,7 +159003,7 @@
         "休閒",
         "策略"
       ],
-      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5527700/04279235fdd0c755beea0fcb054280bb28669d85/header.jpg?t=1798319678",
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5527700/04279235fdd0c755beea0fcb054280bb28669d85/header.jpg?t=1798606848",
       "discount_end": null,
       "is_adult": false,
       "review_score": null,
@@ -159062,7 +159062,7 @@
       "price_pct": null,
       "price_original": null,
       "price_final": null,
-      "release_epoch": 1798603920,
+      "release_epoch": null,
       "tags": [
         "角色扮演",
         "模擬",
@@ -159332,7 +159332,7 @@
       "price_pct": null,
       "price_original": null,
       "price_final": null,
-      "release_epoch": 1798614000,
+      "release_epoch": null,
       "tags": [
         "動作冒險",
         "動作",
@@ -159507,10 +159507,10 @@
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3011610/079584fbacf51df207ea4b43c7a729b1caafbb40/header.jpg?t=1798581380",
       "discount_end": null,
       "is_adult": false,
-      "review_score": null,
-      "review_score_label": null,
-      "review_percent": null,
-      "review_count": null
+      "review_score": 0,
+      "review_score_label": "2 篇使用者評論",
+      "review_percent": 50,
+      "review_count": 2
     },
     "2900250": {
       "appid": "2900250",
@@ -159792,7 +159792,7 @@
       "name": "Basement to Mars",
       "url": "https://store.steampowered.com/app/5669640/",
       "release_date": "2026-12-30",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5669640/41d80287c3e5fbc3e053b54b1150296b9d88c98c/capsule_231x87.jpg?t=1798585826",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5669640/8753795caf34df56f60c7603e07577280aa9c065/capsule_231x87.jpg?t=1798596912",
       "status": "live",
       "price_pct": "-34%",
       "price_original": "NT$ 278.00",
@@ -159820,7 +159820,7 @@
         "第三人稱視角",
         "戰鬥"
       ],
-      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5669640/ceac3d64f860766de17820749d803bf155ce72fe/header.jpg?t=1798585826",
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5669640/9b4083bc3a9cf3741ef8588c6144b4d375706690/header.jpg?t=1798596912",
       "discount_end": 1799776859,
       "is_adult": false,
       "review_score": null,
@@ -159833,7 +159833,7 @@
       "name": "MONSTER WAR: Clicker & RPG",
       "url": "https://store.steampowered.com/app/3869980/",
       "release_date": "2026-12-30",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3869980/def5dc10b10d5acf8af051170b1c7504a5270ac6/capsule_231x87.jpg?t=1798573673",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3869980/a61e562964774b93023011c5729a35c778970c67/capsule_231x87.jpg?t=1798601222",
       "status": "live",
       "price_pct": null,
       "price_original": null,
@@ -159861,13 +159861,13 @@
         "搶先體驗",
         "動作角色扮演"
       ],
-      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3869980/42f9580f433d7b3f90a4651709f8ffacdecb6727/header.jpg?t=1798573673",
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3869980/b44736e876b4db142ceddd7a6ae067467ea00049/header.jpg?t=1798601222",
       "discount_end": null,
       "is_adult": false,
       "review_score": 5,
       "review_score_label": "褒貶不一",
-      "review_percent": 64,
-      "review_count": 45
+      "review_percent": 63,
+      "review_count": 46
     },
     "5051570": {
       "appid": "5051570",
@@ -160014,8 +160014,8 @@
         "可愛",
         "日本動畫",
         "色彩鮮艷",
-        "外星人",
         "色情內容",
+        "外星人",
         "裸露",
         "心理恐怖",
         "愛情",
@@ -160232,7 +160232,7 @@
       "name": "Insomnia Outbreak",
       "url": "https://store.steampowered.com/app/4249610/",
       "release_date": "2026-12-30",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249610/96daca14162d09c91b8d09fff7036c768c2e06d1/capsule_231x87.jpg?t=1798589592",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249610/96daca14162d09c91b8d09fff7036c768c2e06d1/capsule_231x87.jpg?t=1798607849",
       "status": "live",
       "price_pct": null,
       "price_original": null,
@@ -160260,8 +160260,864 @@
         "黑暗",
         "基地建設"
       ],
-      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249610/9ee59c6a640f49e89824c7a7f1073662f0d88c5a/header.jpg?t=1798589592",
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249610/9ee59c6a640f49e89824c7a7f1073662f0d88c5a/header.jpg?t=1798607849",
       "discount_end": null,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "2623060": {
+      "appid": "2623060",
+      "name": "Shatterbelt",
+      "url": "https://store.steampowered.com/app/2623060/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2623060/6852841a3800933da475fff65cc120779a9f3b8a/capsule_231x87.jpg?t=1798614095",
+      "status": "live",
+      "price_pct": "-10%",
+      "price_original": "NT$ 108.00",
+      "price_final": "NT$ 97.00",
+      "release_epoch": 1798614096,
+      "tags": [
+        "動作類 Rogue",
+        "動作",
+        "競技場射擊",
+        "遞增",
+        "射擊",
+        "2D",
+        "俯視視角",
+        "控制器",
+        "科幻",
+        "獨立",
+        "休閒",
+        "太空",
+        "復古",
+        "戰鬥",
+        "單人"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2623060/ff0c8113d6fd83c24d2ec8a0e333211b74001e7b/header.jpg?t=1798614095",
+      "discount_end": 1799172034,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "4419490": {
+      "appid": "4419490",
+      "name": "RoundRulet",
+      "url": "https://store.steampowered.com/app/4419490/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4419490/02a7500fa3d93d6fa5aed6eb47d33b3aa047990e/capsule_231x87.jpg?t=1798606566",
+      "status": "live",
+      "price_pct": null,
+      "price_original": null,
+      "price_final": "NT$ 69.00",
+      "release_epoch": 1798606567,
+      "tags": [
+        "動作",
+        "多人",
+        "2D 格鬥",
+        "線上合作",
+        "動作類 Rogue",
+        "2D",
+        "色彩鮮艷",
+        "獨立",
+        "大型多人",
+        "跑酷",
+        "賭博",
+        "玩家對戰",
+        "合作",
+        "單人",
+        "射擊",
+        "像素風格",
+        "戰鬥",
+        "單機合作"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4419490/63d61255cab2ea7c2e71dabf96d2262ed5ac5e47/header.jpg?t=1798606566",
+      "discount_end": null,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "3134190": {
+      "appid": "3134190",
+      "name": "Way Out",
+      "url": "https://store.steampowered.com/app/3134190/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3134190/83dab02649882330464458aae605f30b347c679d/capsule_231x87.jpg?t=1798604746",
+      "status": "live",
+      "price_pct": "-20%",
+      "price_original": "NT$ 50.00",
+      "price_final": "NT$ 40.00",
+      "release_epoch": 1798604748,
+      "tags": [
+        "多人",
+        "線上合作",
+        "社交推理",
+        "生存",
+        "派對遊戲",
+        "合作",
+        "玩家對戰",
+        "採礦",
+        "探索",
+        "搞笑",
+        "像素風格",
+        "動作",
+        "程序生成",
+        "玩家合作",
+        "冒險",
+        "俯視視角",
+        "2D",
+        "自訂角色",
+        "恐怖",
+        "資源管理"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3134190/da65c867e880d7052c85c3654a507ff3d346b700/header.jpg?t=1798604746",
+      "discount_end": 1799776844,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "5044990": {
+      "appid": "5044990",
+      "name": "卡牌决斗：黑暗仪式",
+      "url": "https://store.steampowered.com/app/5044990/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5044990/c032d005653052b002df4b3ae63fd6742441383a/capsule_231x87.jpg?t=1798609647",
+      "status": "live",
+      "price_pct": "-10%",
+      "price_original": "NT$ 158.00",
+      "price_final": "NT$ 142.00",
+      "release_epoch": 1798609648,
+      "tags": [
+        "策略",
+        "卡牌對戰",
+        "撲克牌",
+        "輕度 Rogue",
+        "卡牌遊戲",
+        "3D",
+        "風格化",
+        "哥德",
+        "獨立",
+        "黑暗",
+        "單人"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5044990/7350dce2b523ac84c63e20a152fa4d4b514b410f/header.jpg?t=1798609647",
+      "discount_end": 1799776825,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "4997430": {
+      "appid": "4997430",
+      "name": "ローマ帝国の逆襲　Counter Attack of Roman Empire",
+      "url": "https://store.steampowered.com/app/4997430/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4997430/a4175876f82b36680798e017023b56e080a3f7b6/capsule_231x87.jpg?t=1798607360",
+      "status": "live",
+      "price_pct": null,
+      "price_original": null,
+      "price_final": "免費",
+      "release_epoch": 1798607359,
+      "tags": [
+        "即時戰術",
+        "角色扮演",
+        "策略",
+        "軍事",
+        "戰爭",
+        "模擬",
+        "即時策略",
+        "女主人翁",
+        "3D",
+        "歷史",
+        "免費遊玩",
+        "獨立",
+        "選擇導向",
+        "戰術",
+        "單人"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4997430/69e5ff49358770a238b397172843ce9764b597a9/header.jpg?t=1798607360",
+      "discount_end": null,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "4842640": {
+      "appid": "4842640",
+      "name": "Subsector Zero",
+      "url": "https://store.steampowered.com/app/4842640/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4842640/77cc073fc2d7b6f1297d3529292dc2d9cb19031d/capsule_231x87.jpg?t=1798592253",
+      "status": "live",
+      "price_pct": "-41%",
+      "price_original": "NT$ 108.00",
+      "price_final": "NT$ 64.00",
+      "release_epoch": 1798592255,
+      "tags": [
+        "冒險",
+        "動作",
+        "動作冒險",
+        "街機",
+        "3D",
+        "第一人稱視角",
+        "80 年代",
+        "90 年代",
+        "黑暗",
+        "恐怖",
+        "開放世界",
+        "獨立",
+        "搶先體驗",
+        "程序生成",
+        "合作",
+        "多人",
+        "線上合作",
+        "單人"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4842640/2c7e820a6af518208db64efd042f235fbf67a844/header.jpg?t=1798592253",
+      "discount_end": 1799172032,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "4885410": {
+      "appid": "4885410",
+      "name": "Garaged Crypto Miner",
+      "url": "https://store.steampowered.com/app/4885410/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4885410/312a4f32632d491b715739f864ade8bd56d4e40c/capsule_231x87.jpg?t=1798597439",
+      "status": "live",
+      "price_pct": "-20%",
+      "price_original": "NT$ 198.00",
+      "price_final": "NT$ 158.00",
+      "release_epoch": 1798597440,
+      "tags": [
+        "模擬",
+        "大戰略",
+        "沙盒",
+        "放置",
+        "沉浸模擬",
+        "時間管理",
+        "2D",
+        "極簡主義",
+        "資本主義",
+        "經濟",
+        "獨立",
+        "管理",
+        "自動化",
+        "資源管理",
+        "貿易",
+        "單人"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4885410/cc18d9e5413cb70867949b3ebb9d944f99e8297b/header.jpg?t=1798597439",
+      "discount_end": 1799172057,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "4334780": {
+      "appid": "4334780",
+      "name": "Hakuroku Game Collection",
+      "url": "https://store.steampowered.com/app/4334780/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4334780/7906bb5800033701dad5a298b1709f5425f6bc21/capsule_231x87.jpg?t=1798600047",
+      "status": "live",
+      "price_pct": "-10%",
+      "price_original": "NT$ 343.00",
+      "price_final": "NT$ 308.00",
+      "release_epoch": 1798600048,
+      "tags": [
+        "休閒",
+        "棋盤遊戲",
+        "回合制戰術",
+        "多人",
+        "玩家對戰",
+        "單人",
+        "獨立"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4334780/3ab20c418f96fd2818f8d9ea4ab4f2ffd010e99a/header.jpg?t=1798600047",
+      "discount_end": 1799776825,
+      "is_adult": false,
+      "review_score": 0,
+      "review_score_label": "1 篇使用者評論",
+      "review_percent": 100,
+      "review_count": 1
+    },
+    "4732430": {
+      "appid": "4732430",
+      "name": "(Spell+Fract)",
+      "url": "https://store.steampowered.com/app/4732430/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4732430/f2e84017a9e01f76d01898e82248731fd2e92708/capsule_231x87.jpg?t=1798595812",
+      "status": "live",
+      "price_pct": "-40%",
+      "price_original": "NT$ 275.00",
+      "price_final": "NT$ 165.00",
+      "release_epoch": 1798595813,
+      "tags": [
+        "動作",
+        "街機",
+        "動作類 Rogue",
+        "3D",
+        "卡通風格",
+        "工藝",
+        "奇幻",
+        "魔法",
+        "戰鬥",
+        "玩家合作",
+        "獨立",
+        "玩家對戰",
+        "多人",
+        "線上合作",
+        "單人"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4732430/f103722bc7973ec06f4cbbc480c7427e4f50a0d4/header.jpg?t=1798595812",
+      "discount_end": 1799172050,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "5821730": {
+      "appid": "5821730",
+      "name": "Doors - Would You Rather",
+      "url": "https://store.steampowered.com/app/5821730/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5821730/aa3f967188202e1372ee5d716424187e6e0935b9/capsule_231x87.jpg?t=1798610272",
+      "status": "live",
+      "price_pct": null,
+      "price_original": null,
+      "price_final": "NT$ 48.00",
+      "release_epoch": 1798610273,
+      "tags": [
+        "自選冒險體驗",
+        "探索",
+        "互動小說",
+        "動作冒險",
+        "3D",
+        "第一人稱視角",
+        "冒險",
+        "恐怖",
+        "心理恐怖",
+        "選擇導向",
+        "控制器",
+        "多結局",
+        "敘事",
+        "劇情豐富",
+        "獨立",
+        "風格化",
+        "氛圍",
+        "懸疑",
+        "黑暗",
+        "復古"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5821730/0e67e56fc022b1818f77ccebef640d7ea6385260/header.jpg?t=1798610272",
+      "discount_end": null,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "5270760": {
+      "appid": "5270760",
+      "name": "Tetrilaunch",
+      "url": "https://store.steampowered.com/app/5270760/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5270760/18aabe30ce4e157af45cd8d5988961a88bdc3c93/capsule_231x87.jpg?t=1798606447",
+      "status": "live",
+      "price_pct": "-16%",
+      "price_original": "NT$ 69.00",
+      "price_final": "NT$ 58.00",
+      "release_epoch": 1798606448,
+      "tags": [
+        "休閒",
+        "策略",
+        "街機",
+        "解謎",
+        "類 Rogue",
+        "方塊掉落",
+        "輕度 Rogue",
+        "2D",
+        "像素風格",
+        "90 年代",
+        "獨立",
+        "懷舊",
+        "復古",
+        "物理",
+        "單人"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5270760/38a7f35afd90fcb027414b92f895616913b4b431/header.jpg?t=1798606447",
+      "discount_end": 1799172006,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "5340760": {
+      "appid": "5340760",
+      "name": "King of Highways",
+      "url": "https://store.steampowered.com/app/5340760/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5340760/713cc88b3be03e2f3da86393af62f0b15fe527ec/capsule_231x87.jpg?t=1798605308",
+      "status": "live",
+      "price_pct": null,
+      "price_original": null,
+      "price_final": "NT$ 117.00",
+      "release_epoch": 1798605208,
+      "tags": [
+        "競速",
+        "動作",
+        "街機",
+        "駕駛",
+        "載具對戰",
+        "毀滅",
+        "獨立",
+        "氛圍",
+        "汽機車模擬",
+        "3D",
+        "色彩鮮艷",
+        "多結局",
+        "物理",
+        "搶先體驗",
+        "劇情豐富",
+        "單人",
+        "快節奏",
+        "值得重玩"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5340760/3ef3d5ee45b7d4adae7c7daf2a40a430debe758f/header.jpg?t=1798605308",
+      "discount_end": null,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "5119860": {
+      "appid": "5119860",
+      "name": "刮刮喵",
+      "url": "https://store.steampowered.com/app/5119860/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5119860/7d5f36f8d163112790f5ac78b562ecac66a48efa/capsule_231x87_tchinese.jpg?t=1798597678",
+      "status": "live",
+      "price_pct": "-21%",
+      "price_original": "NT$ 76.00",
+      "price_final": "NT$ 60.00",
+      "release_epoch": 1798597679,
+      "tags": [
+        "休閒",
+        "桌面夥伴",
+        "放置",
+        "貓",
+        "模擬",
+        "收集型平台",
+        "工具",
+        "生活模擬",
+        "卡通風格",
+        "放鬆",
+        "2D",
+        "接龍",
+        "單人",
+        "動物",
+        "自動化",
+        "卡牌遊戲",
+        "點擊冒險",
+        "可愛",
+        "愜意",
+        "資源管理"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5119860/84d9b3bd4051707b7a3fd605b9680d14e4d7b96c/header_tchinese.jpg?t=1798597678",
+      "discount_end": 1799776857,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "5158010": {
+      "appid": "5158010",
+      "name": "NodeVox: Game Programmer Simulator",
+      "url": "https://store.steampowered.com/app/5158010/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5158010/bec7af6fb27ac2f82340bdc9acb62249aed0bf47/capsule_231x87.jpg?t=1798609694",
+      "status": "live",
+      "price_pct": "-10%",
+      "price_original": "NT$ 198.00",
+      "price_final": "NT$ 178.00",
+      "release_epoch": 1798609695,
+      "tags": [
+        "程式設計",
+        "邏輯",
+        "自動化",
+        "解謎",
+        "關卡編輯",
+        "立體像素",
+        "單人",
+        "模擬",
+        "沙盒"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5158010/823326b2063dc266ee613987ad0c56ec7f2cb8a3/header.jpg?t=1798609694",
+      "discount_end": 1799776812,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "5205940": {
+      "appid": "5205940",
+      "name": "Capyabra-Cadabra",
+      "url": "https://store.steampowered.com/app/5205940/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5205940/c1bff7e0172063fa538bf8a9e79ed9d4a400780a/capsule_231x87.jpg?t=1798608143",
+      "status": "live",
+      "price_pct": null,
+      "price_original": null,
+      "price_final": "NT$ 24.00",
+      "release_epoch": 1798608144,
+      "tags": [
+        "動作",
+        "冒險",
+        "2D 格鬥",
+        "動作類 Rogue",
+        "動作冒險",
+        "街機",
+        "射擊",
+        "彈幕",
+        "俯視視角射擊",
+        "2D",
+        "像素風格",
+        "俯視視角",
+        "奇幻",
+        "復古",
+        "戰鬥",
+        "玩家合作",
+        "單人"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5205940/b8e2435e244d88d29b7f4058f5836fe1db48ac3d/header.jpg?t=1798608143",
+      "discount_end": null,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "5533530": {
+      "appid": "5533530",
+      "name": "Clack Clack Band: Idle Taskbar Jam",
+      "url": "https://store.steampowered.com/app/5533530/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5533530/6e6c803faf511c1a37f5a0dbac68e14d59ff205e/capsule_231x87.jpg?t=1798607079",
+      "status": "live",
+      "price_pct": "-10%",
+      "price_original": "NT$ 69.00",
+      "price_final": "NT$ 62.00",
+      "release_epoch": 1798607088,
+      "tags": [
+        "桌面夥伴",
+        "放置",
+        "遞增",
+        "模擬",
+        "休閒",
+        "嗜好模擬",
+        "2D",
+        "可愛",
+        "色彩鮮艷",
+        "貓",
+        "動物",
+        "搞笑",
+        "闔家",
+        "水豚",
+        "獨立",
+        "自訂角色",
+        "單人",
+        "收集型平台",
+        "溫馨",
+        "放鬆"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5533530/65458912dc4dca15557c92f54247183280cd981d/header.jpg?t=1798607079",
+      "discount_end": 1799776830,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "5494700": {
+      "appid": "5494700",
+      "name": "Sanity Shooter",
+      "url": "https://store.steampowered.com/app/5494700/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5494700/8472f66af48b42f0fb95e80ad982059eab5a1592/capsule_231x87.jpg?t=1798605066",
+      "status": "live",
+      "price_pct": "-15%",
+      "price_original": "NT$ 208.00",
+      "price_final": "NT$ 176.00",
+      "release_epoch": 1798605068,
+      "tags": [
+        "動作",
+        "射擊",
+        "老式射擊",
+        "第一人稱射擊",
+        "第一人稱視角",
+        "歡樂",
+        "鮮血",
+        "獨立",
+        "暴力",
+        "女主人翁",
+        "單人",
+        "競技場射擊",
+        "假 3D",
+        "3D",
+        "色彩鮮艷",
+        "風格化",
+        "90 年代",
+        "氛圍",
+        "黑色幽默",
+        "老式"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5494700/85adcaebde9702e04d314d64b5726cbee4351e1a/header.jpg?t=1798605066",
+      "discount_end": 1799172005,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "5589930": {
+      "appid": "5589930",
+      "name": "Sasurai Shoujo wa Kaze no Fukumama",
+      "url": "https://store.steampowered.com/app/5589930/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5589930/8bbff3ab6e81edf38e231bc2282616327b8d0486/capsule_231x87.jpg?t=1798595003",
+      "status": "live",
+      "price_pct": null,
+      "price_original": null,
+      "price_final": "NT$ 128.00",
+      "release_epoch": 1798595004,
+      "tags": [
+        "冒險",
+        "視覺小說",
+        "自選冒險體驗",
+        "像素風格",
+        "推理",
+        "現代",
+        "二戰",
+        "純文字",
+        "多結局",
+        "暴力",
+        "獨立",
+        "女主人翁",
+        "選擇導向",
+        "單人"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5589930/cc5ae3f9f2a480eec2d0c02b40d5a63b6f4d51df/header.jpg?t=1798595003",
+      "discount_end": null,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "5642460": {
+      "appid": "5642460",
+      "name": "Mystery Box Mania",
+      "url": "https://store.steampowered.com/app/5642460/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5642460/de60d17da5476e523678fcb8b1c8a926db376e09/capsule_231x87.jpg?t=1798595615",
+      "status": "live",
+      "price_pct": "-41%",
+      "price_original": "NT$ 86.00",
+      "price_final": "NT$ 51.00",
+      "release_epoch": 1798595616,
+      "tags": [
+        "休閒",
+        "模擬",
+        "收集型平台",
+        "放置",
+        "遞增",
+        "商店經營",
+        "2D",
+        "色彩鮮艷",
+        "可愛",
+        "像素風格",
+        "自動化",
+        "獨立",
+        "工藝",
+        "經濟",
+        "放鬆",
+        "庫存管理",
+        "單人",
+        "點擊冒險"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5642460/4e18d50fd93d5936f7b51d8dece75f1e7d45af66/header.jpg?t=1798595615",
+      "discount_end": 1799172026,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "5790860": {
+      "appid": "5790860",
+      "name": "TheBanya",
+      "url": "https://store.steampowered.com/app/5790860/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5790860/701db77b1146294070eba5bf14c83c7b6e5cf57d/capsule_231x87.jpg?t=1798604797",
+      "status": "live",
+      "price_pct": "-16%",
+      "price_original": "NT$ 148.00",
+      "price_final": "NT$ 125.00",
+      "release_epoch": 1798604798,
+      "tags": [
+        "休閒",
+        "工作模擬",
+        "沉浸模擬",
+        "嗜好模擬",
+        "3D",
+        "可愛",
+        "氛圍",
+        "闔家",
+        "放鬆",
+        "愜意",
+        "資源管理",
+        "單人"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5790860/154357efe44ad2d4e9c7f5628b61a27c731c2a25/header.jpg?t=1798604797",
+      "discount_end": 1799776836,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "5775490": {
+      "appid": "5775490",
+      "name": "Hoard Road",
+      "url": "https://store.steampowered.com/app/5775490/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5775490/7ef102e9de99a65afa0515d0c85d6c90d17e7121/capsule_231x87.jpg?t=1798607688",
+      "status": "live",
+      "price_pct": null,
+      "price_original": null,
+      "price_final": "免費",
+      "release_epoch": 1798607688,
+      "tags": [
+        "休閒",
+        "放置",
+        "遞增",
+        "像素風格",
+        "冒險",
+        "2D",
+        "免費遊玩",
+        "可愛",
+        "色彩鮮艷",
+        "放鬆",
+        "收集型平台",
+        "橫向捲軸",
+        "獨立",
+        "奇幻",
+        "單人"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5775490/2902ae803b71e5070aa4c18e73c5ffbcb7eff277/header.jpg?t=1798607688",
+      "discount_end": null,
+      "is_adult": false,
+      "review_score": 0,
+      "review_score_label": "2 篇使用者評論",
+      "review_percent": 100,
+      "review_count": 2
+    },
+    "5676230": {
+      "appid": "5676230",
+      "name": "Ore Ascension",
+      "url": "https://store.steampowered.com/app/5676230/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5676230/58bd39374a8962ff24abfc2baaf10cb78dfeb445/capsule_231x87.jpg?t=1798614270",
+      "status": "live",
+      "price_pct": "-31%",
+      "price_original": "NT$ 108.00",
+      "price_final": "NT$ 75.00",
+      "release_epoch": 1798614271,
+      "tags": [
+        "休閒",
+        "模擬",
+        "沙盒",
+        "遞增",
+        "3D",
+        "色彩鮮艷",
+        "第一人稱視角",
+        "風格化",
+        "第三人稱視角",
+        "獨立",
+        "自動化",
+        "建造",
+        "經濟",
+        "管理",
+        "採礦",
+        "放鬆",
+        "基地建設",
+        "物理",
+        "資源管理",
+        "單人"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5676230/77465f5a081389f058fd412af5c88cdcec3bee5f/header.jpg?t=1798614270",
+      "discount_end": 1799776829,
+      "is_adult": false,
+      "review_score": null,
+      "review_score_label": null,
+      "review_percent": null,
+      "review_count": null
+    },
+    "5766570": {
+      "appid": "5766570",
+      "name": "Knight Sky",
+      "url": "https://store.steampowered.com/app/5766570/",
+      "release_date": "2026-12-30",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5766570/83ca6737f8d215f5a543551c4b6e45502a2fddb8/capsule_231x87.jpg?t=1798615347",
+      "status": "live",
+      "price_pct": "-15%",
+      "price_original": "NT$ 343.00",
+      "price_final": "NT$ 291.00",
+      "release_epoch": 1798595076,
+      "tags": [
+        "探索",
+        "角色扮演",
+        "迷宮探索",
+        "玩家合作",
+        "玩家對戰",
+        "MMORPG",
+        "自訂角色",
+        "3D",
+        "冒險",
+        "第一人稱視角",
+        "第三人稱視角",
+        "大型多人",
+        "開放世界",
+        "色彩鮮艷",
+        "風格化",
+        "奇幻",
+        "獨立",
+        "搶先體驗",
+        "魔法",
+        "職業導向"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5766570/5b8e8a912122ca466cab9102145f4bec0a0ddc0d/header.jpg?t=1798615347",
+      "discount_end": 1799776832,
       "is_adult": false,
       "review_score": null,
       "review_score_label": null,
@@ -160339,47 +161195,6 @@
       "review_count": 3219
     },
     {
-      "appid": "4038320",
-      "name": "翻天喜地湊大錢",
-      "url": "https://store.steampowered.com/app/4038320/",
-      "release_date": "2025-12-11",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4038320/674c61a3207025fc6aa80c1cc1c9ea2982bb865f/capsule_231x87_tchinese.jpg?t=1790584507",
-      "status": "live",
-      "price_pct": "-50%",
-      "price_original": "NT$ 156.00",
-      "price_final": "NT$ 78.00",
-      "release_epoch": 1765443526,
-      "tags": [
-        "遞增",
-        "放置",
-        "打寶",
-        "牌組製作",
-        "卡牌遊戲",
-        "賭博",
-        "撲克牌",
-        "休閒",
-        "歡樂",
-        "像素風格",
-        "資源管理",
-        "街機",
-        "2D",
-        "色彩鮮艷",
-        "搞笑",
-        "中世紀",
-        "單人",
-        "獨立",
-        "策略",
-        "3D"
-      ],
-      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4038320/f59966048fe516a9e6985bb9e91f3f703c28aa98/header_tchinese.jpg?t=1790584507",
-      "discount_end": 1799085600,
-      "is_adult": false,
-      "review_score": 8,
-      "review_score_label": "極度好評",
-      "review_percent": 86,
-      "review_count": 1925
-    },
-    {
       "appid": "253650",
       "name": "Sparkle 2 Evo",
       "url": "https://store.steampowered.com/app/253650/",
@@ -160421,6 +161236,47 @@
       "review_count": 1528
     },
     {
+      "appid": "4038320",
+      "name": "翻天喜地湊大錢",
+      "url": "https://store.steampowered.com/app/4038320/",
+      "release_date": "2025-12-11",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4038320/674c61a3207025fc6aa80c1cc1c9ea2982bb865f/capsule_231x87_tchinese.jpg?t=1790584507",
+      "status": "live",
+      "price_pct": "-50%",
+      "price_original": "NT$ 156.00",
+      "price_final": "NT$ 78.00",
+      "release_epoch": 1765443526,
+      "tags": [
+        "遞增",
+        "放置",
+        "打寶",
+        "牌組製作",
+        "卡牌遊戲",
+        "賭博",
+        "撲克牌",
+        "休閒",
+        "歡樂",
+        "像素風格",
+        "資源管理",
+        "街機",
+        "2D",
+        "色彩鮮艷",
+        "搞笑",
+        "中世紀",
+        "單人",
+        "獨立",
+        "策略",
+        "3D"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4038320/f59966048fe516a9e6985bb9e91f3f703c28aa98/header_tchinese.jpg?t=1790584507",
+      "discount_end": 1799085600,
+      "is_adult": false,
+      "review_score": 8,
+      "review_score_label": "極度好評",
+      "review_percent": 86,
+      "review_count": 1925
+    },
+    {
       "appid": "2368930",
       "name": "島民: 新天地",
       "url": "https://store.steampowered.com/app/2368930/",
@@ -160460,47 +161316,6 @@
       "review_score_label": "壓倒性好評",
       "review_percent": 96,
       "review_count": 1282
-    },
-    {
-      "appid": "2144740",
-      "name": "《幽影行者 2》 Ghostrunner 2",
-      "url": "https://store.steampowered.com/app/2144740/",
-      "release_date": "2023-10-26",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2144740/capsule_231x87_tchinese.jpg?t=1793370527",
-      "status": "live",
-      "price_pct": "-80%",
-      "price_original": "NT$ 990.00",
-      "price_final": "NT$ 198.00",
-      "release_epoch": 1698332112,
-      "tags": [
-        "動作",
-        "電馭叛客",
-        "砍殺",
-        "快節奏",
-        "奔跑",
-        "低容錯",
-        "第一人稱視角",
-        "劍術",
-        "暴力",
-        "載具對戰",
-        "音樂",
-        "冒險",
-        "動作冒險",
-        "末日之後",
-        "單人",
-        "戰鬥",
-        "忍者",
-        "鮮血",
-        "摩托車",
-        "格鬥"
-      ],
-      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2144740/header_tchinese.jpg?t=1793370527",
-      "discount_end": 1799085600,
-      "is_adult": false,
-      "review_score": 8,
-      "review_score_label": "極度好評",
-      "review_percent": 80,
-      "review_count": 8241
     },
     {
       "appid": "1315980",
@@ -160582,7 +161397,48 @@
       "review_score": 5,
       "review_score_label": "褒貶不一",
       "review_percent": 69,
-      "review_count": 4510
+      "review_count": 4622
+    },
+    {
+      "appid": "2144740",
+      "name": "《幽影行者 2》 Ghostrunner 2",
+      "url": "https://store.steampowered.com/app/2144740/",
+      "release_date": "2023-10-26",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2144740/capsule_231x87_tchinese.jpg?t=1793370527",
+      "status": "live",
+      "price_pct": "-80%",
+      "price_original": "NT$ 990.00",
+      "price_final": "NT$ 198.00",
+      "release_epoch": 1698332112,
+      "tags": [
+        "動作",
+        "電馭叛客",
+        "砍殺",
+        "快節奏",
+        "奔跑",
+        "低容錯",
+        "第一人稱視角",
+        "劍術",
+        "暴力",
+        "載具對戰",
+        "音樂",
+        "冒險",
+        "動作冒險",
+        "末日之後",
+        "單人",
+        "戰鬥",
+        "忍者",
+        "鮮血",
+        "摩托車",
+        "格鬥"
+      ],
+      "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2144740/header_tchinese.jpg?t=1793370527",
+      "discount_end": 1799085600,
+      "is_adult": false,
+      "review_score": 8,
+      "review_score_label": "極度好評",
+      "review_percent": 80,
+      "review_count": 8241
     },
     {
       "appid": "1867240",
